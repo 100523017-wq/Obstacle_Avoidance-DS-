@@ -30,7 +30,7 @@ lpvds_matlab_ref.mat			 │
 
 ## Files
 
-| File | Role | Brief |
+| File | Role | 
 |---|---|
 | `export_lpvds_for_python.m` | MATLAB: saves the DS learned in `gui_lpvDS` to `lpvds_matlab_ref.mat` | 
 | `lpvds_matlab_ref.mat` | the learned 2D LPV-DS (GMM, A_k, b_k, attractor, demonstration) | 
@@ -63,7 +63,7 @@ checks, saves `tcp_paths.png` and `signals.png`, and replays the runs in the MuJ
 in real time (Tab / Shift+Tab hide the side panels). The demonstration video is a screen recording of
 this viewer.
 
--Workspace check only: `python panda_scene.py`.
+- Workspace check only: `python panda_scene.py`.
 - A new DS: learn it in MATLAB (`setup_demo`, `gui_lpvDS`, LPV-DS with QLF). With the GUI still open,
   make this folder MATLAB's current folder and export:
   ```matlab
