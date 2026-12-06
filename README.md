@@ -34,16 +34,16 @@ lpvds_matlab_ref.mat			 │
 |---|---|
 | `export_lpvds_for_python.m` | MATLAB: saves the DS learned in `gui_lpvDS` to `lpvds_matlab_ref.mat` | 
 | `lpvds_matlab_ref.mat` | the learned 2D LPV-DS (GMM, A_k, b_k, attractor, demonstration) | 
-| `lpv_ds.py` | Python port of the LPV-DS (identical to MATLAB to ~1e-14) | step 1 |
-| `ds3d.py` | 3D DS: learned planar DS + stable z-dynamics; finds P with A_kᵀP + PA_k < 0 | 2.1 |
+| `lpv_ds.py` | Python port of the LPV-DS (identical to MATLAB to ~1e-14) | 
+| `ds3d.py` | 3D DS: learned planar DS + stable z-dynamics; finds P with A_kᵀP + PA_k < 0 |
 | `modulation3d.py` | 3D obstacle (sphere/ellipsoid): Γ(x), n = ∇Γ/‖∇Γ‖, orthonormal [n, e₁, e₂], D(x), M(x) | 
 | `robot_setup.py` | DS → robot frame, ball + gripper-aware safety ellipsoid, collision-free start points, IK | 
 | `ds_controller.py` | speed/acceleration limits, q̇ = J_p⁺ẋ + null-space orientation/posture, joint limits | 
 | `panda_kinematics_np.py` | numpy forward kinematics/Jacobians of the Panda (cross-check of MuJoCo) | 
-| `collision_geometry.py` | exact distance robot ↔ ball from the collision hulls | 6–7 |
+| `collision_geometry.py` | exact distance robot ↔ ball from the collision hulls |
 | `panda_scene.py` | builds the MuJoCo scene; standalone: reachability checks of the workspace | 
 | `main.py` | **main script**: DS drives the robot, checks, figures, real-time replay | 
-| `viewer_utils.py` | smooth real-time viewer timing | 7 |
+| `viewer_utils.py` | smooth real-time viewer timing |
 | `models/franka_emika_panda/` | Panda model from MuJoCo Menagerie (Apache-2.0, see its LICENSE) | 
 
 ## Run
