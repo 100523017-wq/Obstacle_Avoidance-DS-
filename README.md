@@ -31,20 +31,20 @@ lpvds_matlab_ref.mat			 │
 ## Files
 
 | File | Role | Brief |
-|---|---|---|
-| `export_lpvds_for_python.m` | MATLAB: saves the DS learned in `gui_lpvDS` to `lpvds_matlab_ref.mat` | step 1 |
-| `lpvds_matlab_ref.mat` | the learned 2D LPV-DS (GMM, A_k, b_k, attractor, demonstration) | step 1 |
+|---|---|
+| `export_lpvds_for_python.m` | MATLAB: saves the DS learned in `gui_lpvDS` to `lpvds_matlab_ref.mat` | 
+| `lpvds_matlab_ref.mat` | the learned 2D LPV-DS (GMM, A_k, b_k, attractor, demonstration) | 
 | `lpv_ds.py` | Python port of the LPV-DS (identical to MATLAB to ~1e-14) | step 1 |
 | `ds3d.py` | 3D DS: learned planar DS + stable z-dynamics; finds P with A_kᵀP + PA_k < 0 | 2.1 |
-| `modulation3d.py` | 3D obstacle (sphere/ellipsoid): Γ(x), n = ∇Γ/‖∇Γ‖, orthonormal [n, e₁, e₂], D(x), M(x) | 2.2, 2.3 |
-| `robot_setup.py` | DS → robot frame, ball + gripper-aware safety ellipsoid, collision-free start points, IK | steps 5–6 |
-| `ds_controller.py` | speed/acceleration limits, q̇ = J_p⁺ẋ + null-space orientation/posture, joint limits | step 6 |
-| `panda_kinematics_np.py` | numpy forward kinematics/Jacobians of the Panda (cross-check of MuJoCo) | 5–6 |
+| `modulation3d.py` | 3D obstacle (sphere/ellipsoid): Γ(x), n = ∇Γ/‖∇Γ‖, orthonormal [n, e₁, e₂], D(x), M(x) | 
+| `robot_setup.py` | DS → robot frame, ball + gripper-aware safety ellipsoid, collision-free start points, IK | 
+| `ds_controller.py` | speed/acceleration limits, q̇ = J_p⁺ẋ + null-space orientation/posture, joint limits | 
+| `panda_kinematics_np.py` | numpy forward kinematics/Jacobians of the Panda (cross-check of MuJoCo) | 
 | `collision_geometry.py` | exact distance robot ↔ ball from the collision hulls | 6–7 |
-| `panda_scene.py` | builds the MuJoCo scene; standalone: reachability checks of the workspace | step 5 |
-| `main.py` | **main script**: DS drives the robot, checks, figures, real-time replay | steps 6–7 |
+| `panda_scene.py` | builds the MuJoCo scene; standalone: reachability checks of the workspace | 
+| `main.py` | **main script**: DS drives the robot, checks, figures, real-time replay | 
 | `viewer_utils.py` | smooth real-time viewer timing | 7 |
-| `models/franka_emika_panda/` | Panda model from MuJoCo Menagerie (Apache-2.0, see its LICENSE) | step 5 |
+| `models/franka_emika_panda/` | Panda model from MuJoCo Menagerie (Apache-2.0, see its LICENSE) | 
 
 ## Run
 In order to run the program, there are some libraries that need to be installed before hand, using 'pip install' in the terminal. Here we list them:
